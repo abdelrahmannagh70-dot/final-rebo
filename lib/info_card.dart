@@ -1,70 +1,35 @@
 import 'package:flutter/material.dart';
 
-class InfoCard extends StatelessWidget {
+class InfoItem extends StatelessWidget {
   final IconData icon;
-  final String title;
-  final String subtitle;
+  final String text;
 
-  const InfoCard({
+  const InfoItem({
     super.key,
     required this.icon,
-    required this.title,
-    required this.subtitle,
+    required this.text,
   });
 
   @override
   Widget build(BuildContext context) {
     return Container(
-      width: double.infinity,
-      padding: const EdgeInsets.symmetric(
-        horizontal: 15,
-        vertical: 12,
-      ),
-      decoration: BoxDecoration(
-        color: const Color(0xFF1C1F24),
-        borderRadius: BorderRadius.circular(12),
-      ),
+      width: 320,
+      padding: const EdgeInsets.all(15),
+      color: Colors.white,
       child: Row(
         children: [
-
-
-          Container(
-            width: 42,
-            height: 42,
-            decoration: const BoxDecoration(
-              shape: BoxShape.circle,
-              color: Color(0xFF292C32),
-            ),
-            child: Icon(
-              icon,
-              color: const Color(0xFFD4AF37),
-              size: 22,
-            ),
+          Icon(
+            icon,
+            color: Colors.blue,
           ),
 
-          const SizedBox(width: 14),
+          const SizedBox(width: 15),
 
-
-          Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Text(
-                title,
-                style: const TextStyle(
-                  color: Colors.white,
-                  fontSize: 15,
-                  fontWeight: FontWeight.w500,
-                ),
-              ),
-              const SizedBox(height: 3),
-              Text(
-                subtitle,
-                style: const TextStyle(
-                  color: Colors.grey,
-                  fontSize: 12,
-                ),
-              ),
-            ],
+          Text(
+            text,
+            style: const TextStyle(
+              fontSize: 16,
+            ),
           ),
         ],
       ),

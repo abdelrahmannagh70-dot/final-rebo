@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'business_card_screen.dart';
+
 void main() {
   runApp(const MyApp());
 }
@@ -9,13 +10,9 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
+    return const MaterialApp(
       debugShowCheckedModeBanner: false,
-      title: 'Business Card',
-      theme: ThemeData(
-        useMaterial3: true,
-      ),
-      home: const BusinessCardScreen(),
+      home: BusinessCard(),
     );
   }
 }

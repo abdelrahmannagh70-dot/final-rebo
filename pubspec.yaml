@@ -22,7 +22,5 @@ dev_dependencies:
 flutter:
   uses-material-design: true
 
-  # لو هتستخدم الصور بعدين، شيل # وحط مسارات الصور هنا
-  # assets:
-  #   - assets/
-  #   - images/
+  assets:
+    - assets/logo.png

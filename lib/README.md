@@ -78,8 +78,3 @@ The Confirm Password field must be the same as the Password field.
 ## Project Structure
 
 ```text
-lib/
-├── main.dart
-├── login.dart
-├── signup.dart
-└── validation.dart

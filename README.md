@@ -1,38 +1,91 @@
-# Search Store App
+# Auraa Perfume Store App
 
-A simple Flutter shopping store UI application.
+A simple Flutter mobile application for browsing and exploring perfumes.
 
 ## Features
 
-* Home screen
-* Search screen
-* Shopping cart
-* Favorites
-* Account screen
+* Browse perfume products
+* Search for perfumes
+* View exclusive offers
+* View best-selling products
+* Login screen
+* Sign Up screen
 * Bottom navigation bar
-* Clean and simple user interface
+* Product cards with images and prices
 
-## Technologies
-
-* Flutter
-* Dart
-* Android Studio
-
-## UI Screenshots
+## Screens
 
 ### Home Screen
 
-![Home Screen](screenshots/22222222222222222.jpg)
+<img src="assets/home_screen.png" width="300">
 
-### Search Screen
 
-![Search Screen](screenshots/![333333333333333.jpg])
+### Home Screen2
 
-### run Screen
+<img src="assets/home_screen2.png" width="300">
 
-![run Screen](screenshots/![11111111111111.jpg])
+### Login Screen
 
-### bottom nav Screen
+<img src="assets/login_screen.png" width="300">
 
-![Favorites Screen](screenshots/![444444444444444.jpg])
+### Sign Up Screen
 
+<img src="assets/signup_screen.png" width="300">
+
+## Project Structure
+
+```text
+lib/
+├── main.dart
+├── home.dart
+├── login.dart
+├── signup.dart
+├── search.dart
+├── bottom_nav.dart
+└── product_card.dart
+
+assets/
+├── perfume1.jpeg
+├── perfume2.jpeg
+├── perfume3.jpeg
+├── perfume4.jpeg
+├── home_screen.png/home_screen2.png
+├── login_screen.png
+└── signup_screen.png
+
+```
+
+## How to Run the Project
+
+1. Clone or download the project.
+2. Open the project in Android Studio or VS Code.
+3. Run:
+
+```bash
+flutter pub get
+```
+
+4. Start an emulator or connect a physical device.
+5. Run:
+
+```bash
+flutter run
+```
+
+## Technologies Used
+
+* Flutter
+* Dart
+* Material Design
+
+## Navigation
+
+The application starts on the Home screen.
+
+From the Home screen, the user can press the account icon to open the Login screen.
+
+From the Login screen, the user can navigate to the Sign Up screen.
+
+## Author
+
+Flutter Task Project

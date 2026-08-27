@@ -8,6 +8,8 @@ class BottomNav extends StatelessWidget {
     return BottomNavigationBar(
       type: BottomNavigationBarType.fixed,
 
+      currentIndex: 0,
+
       selectedItemColor: Colors.green,
 
       unselectedItemColor: Colors.grey,
@@ -15,13 +17,13 @@ class BottomNav extends StatelessWidget {
       items: const [
 
         BottomNavigationBarItem(
-          icon: Icon(Icons.store),
-          label: 'Shop',
+          icon: Icon(Icons.home),
+          label: 'Home',
         ),
 
         BottomNavigationBarItem(
           icon: Icon(Icons.search),
-          label: 'Explor',
+          label: 'Explore',
         ),
 
         BottomNavigationBarItem(
